@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "url": "https://workingnomads.com/jobs/principal-applied-ai-engineer-vi-1779941",
+    "title": "[Remote Job] Principal Applied AI Engineer at Vi | Working Nomads",
+    "snippet": "",
+    "company": "Vi",
+    "location": "Aggregator",
+    "region": "Remote",
+    "content": "# Principal Applied AI Engineer\n\nVi\n\nFull-time\n\nUSA\n\nSenior Level\n\nPosted 4\u00a0hours ago\n\nengineer\n\njavascript\n\npython\n\naws\n\narchitecture\n\n\nApply for this position \u2192\n\nGo ad-free with Premium \u00d7\n\n\n**Description**\n\nWe\u2019re looking for a lead engineer who can take Vi\u2019s AI agent capabilities and make them work in production healthcare environments. You\u2019ll build and ship AI systems for clients \u2014 owning everything from data ingestion and CRM integration to real-time agent infrastructure and HIPAA-compliant delivery. This is a client-facing role: you work closely with enterprise customers to understand their workflows, then you build AI orchestrated workflows that automate them.\n\nYou\u2019re comfortable with databases, data pipelines, AI/ML tooling, agent configuration, and the messy realities of integrating with healthcare data systems. You ship fast, you think in products, and you don\u2019t wait for specs.\n\nKey Responsibilities\n\n* Build and deploy AI-powered voice and messaging agents for healthcare and life sciences clients, end-to-end.\n* Translate client workflows into real agent workflow design. Run technical sessions with clients' clinical, IT, and ops teams; converting needs into prompts, tools, retrieval shapes, and vector stores.\n* Integrate with client data systems including CRMs, EHR/EMR platforms, specialty pharmacy systems, claims and Rx data feeds and build the ingestion pipelines to support them.\n* Write the production stack in TypeScript - agent runtime, routing, orchestration, evals; help build out the ML side in Python (training, embeddings, model registry); compose declarative guardrails & integrations within workflows.\n* Engineer within HIPAA constraints: real-time API access to PHI (never stored at rest), de-identification pipelines, US-only data residency, encrypted recordings.\n* Design and maintain databases (relational and caching layers) that support both real-time agent operations and compliance audit trails.\n* Implement output guardrails ensuring agents remain informational and compliant with healthcare regulatory requirements.\n* Codify per-client configuration patterns into reusable components so each new client onboards faster than the last.\n* Collaborate with product, account management, and platform engineering to translate field learnings into platform improvements.\n\nWhat We\u2019re Looking For\n\n* 7+ years in a production engineering role shipping customer-facing software. Solutions engineering or consulting backgrounds qualify if you were writing and deploying production code, not just scoping it.\n* Fluency in modern programming languages (Javascript/Node, Typescript, Python, etc)\n* Experience building and operating real-time systems: WebSockets, streaming media, event-driven architectures, or high-throughput API services.\n* Production integration work with CRM platforms (Salesforce, HubSpot, or similar), healthcare data systems (EHR/EMR, claims, pharmacy), or data warehouse/lake connectors (Snowflake, Databricks, S3).\n* Have built retrieva",
+    "score": 85,
+    "extracted_title": "Principal Applied AI Engineer",
+    "extracted_employer": "Vi",
+    "source_board": "Working Nomads",
+    "stack": "TypeScript, Python, AWS, AI Agents",
+    "location_remote": "USA (Remote)",
+    "reason": "Perfect alignment with candidate's experience in AI agent orchestration, voice layers, and TypeScript production stacks.",
+    "india_doable": true,
+    "has_required_skills": true,
+    "role_matches": true,
+    "also_seen_on": [],
+    "scan_date": "2026-12-12"
+  }
+]
